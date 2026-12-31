@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Cybersecurity & IT</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --border: #334155;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Hero */
+    header {
+      padding: 70px 0 50px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 0 auto 24px;
+      font-size: 1.05rem;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #0f172a;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Sections */
+    section {
+      margin-top: 50px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #ffffff;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+
+    /* About Card */
+    .about-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      color: var(--text);
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .skill-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .skill-card h3 {
+      color: var(--accent);
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .project-category {
+      font-size: 0.78rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .project-card h3 {
+      color: #ffffff;
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .project-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Hero Section -->
+    <header>
+      <div class="badge">Available for Entry-Level Roles in Riyadh</div>
+      <h1>Your Full Name</h1>
+      <p>
+        Computer Science Graduate | Aspiring SOC Analyst (L1) &amp; IT Support Specialist.<br />
+        Passionate about defensive cybersecurity, networking, Linux environments, and data analysis.
+      </p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" class="btn btn-primary">LinkedIn</a>
+        <a href="https://github.com/YOUR-GITHUB" target="_blank" class="btn btn-outline">GitHub</a>
+        <a href="mailto:your.email@example.com" class="btn btn-outline">Email Me</a>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-card">
+        <p>
+          I am a Computer Science graduate focused on starting my career in defensive cybersecurity (SOC) and IT operations.
+          I actively build hands-on technical experience through practical labs on <strong>TryHackMe</strong>, networking
+          studies via <strong>Cisco Networking Academy</strong>, configuring <strong>Linux (Ubuntu)</strong> environments,
+          and developing analytical dashboards using <strong>Power BI</strong> and <strong>Power Query</strong>.
+          Combined with strong communication and problem-solving skills from my customer service background, I am ready to
+          contribute to a dynamic technical team in Riyadh.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Cybersecurity &amp; Networking</h3>
+          <div class="tags">
+            <span class="tag">TryHackMe Labs</span>
+            <span class="tag">Cisco Networking</span>
+            <span class="tag">TCP/IP &amp; Subnetting</span>
+            <span class="tag">Defensive Security</span>
+            <span class="tag">Security Monitoring</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Systems &amp; IT Support</h3>
+          <div class="tags">
+            <span class="tag">Linux (Ubuntu)</span>
+            <span class="tag">Windows OS</span>
+            <span class="tag">Troubleshooting</span>
+            <span class="tag">Command Line (CLI)</span>
+            <span class="tag">Boot &amp; Storage Setup</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Data &amp; Documentation</h3>
+          <div class="tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">Power Query</span>
+            <span class="tag">Data Cleaning</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Technical Write-ups</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects &amp; Hands-on Labs</h2>
+      <div class="projects-grid">
+
+        <!-- Power BI Project -->
+        <div class="project-card">
+          <div>
+            <div class="project-category">Data Analysis</div>
+            <h3>Power BI &amp; Power Query Dashboards</h3>
+            <p>
+              Interactive dashboards showcasing data cleaning, transformation with Power Query, and visual storytelling.
+              Includes recorded video walkthroughs demonstrating key insights and filters.
+            </p>
+          </div>
+          <a href="https://github.com/YOUR-GITHUB" target="_blank" class="project-link">View Repo &amp; Video Demo →</a>
+        </div>
+
+        <!-- TryHackMe Project -->
+        <div class="project-card">
+          <div>
+            <div class="project-category">Cybersecurity</div>
+            <h3>TryHackMe Lab Write-ups</h3>
+            <p>
+              Documented solutions and step-by-step methodologies from defensive security, networking, and Linux labs
+              completed on TryHackMe to demonstrate analytical thinking.
+            </p>
+          </div>
+          <a href="https://github.com/YOUR-GITHUB" target="_blank" class="project-link">View Write-ups →</a>
+        </div>
+
+        <!-- Linux Project -->
+        <div class="project-card">
+          <div>
+            <div class="project-category">Systems &amp; Linux</div>
+            <h3>Portable Ubuntu Linux Environment</h3>
+            <p>
+              Installation, partitioning, and configuration of a portable Ubuntu Linux OS on external storage via Windows,
+              used as a dedicated environment for networking and cybersecurity practice.
+            </p>
+          </div>
+          <a href="https://github.com/YOUR-GITHUB" target="_blank" class="project-link">View Documentation →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Your Full Name • Built with HTML &amp; CSS on GitHub Pages</p>
+    </footer>
+  </div>
+
+</body>
+</html>
